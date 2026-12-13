@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mūzikas vēsture</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="logo" href="#sakums">Mūzikas pionieri</a>
+      <nav aria-label="Galvenā navigācija">
+        <a href="#sakums">Sākums</a>
+        <a href="#izstade">Izstāde</a>
+        <a href="#attelu-galerija">Galerija</a>
+        <a href="#par-mums">Par projektu</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="sakums">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="eyebrow">Virtuālā izstāde</p>
+          <h1><i>Mūzikas pionieri</i></h1>
+          <p class="hero-text">Svarīgākās personības mūzikas vēsturē, <u><a href="#izstade">Šeit</a></u></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="izstade">
+      <div class="container">
+        <div class="exhibition-row">
+          <div class="gallery" data-gallery aria-label="Izstādes attēlu galerija">
+            <h3 class="gallery-title" data-gallery-title></h3>
+            <figure class="gallery-frame" data-title="Ludvigs van Bēthovens">
+              <img src="images/beethoven_bilde.jpg" alt="Bēthovena attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Bobs Mārlijs" hidden>
+              <img src="images/bob_bilde.webp" alt="Boba Mārlija attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Grandmaster Flash" hidden>
+              <img src="images/flash_bilde.webp" alt="Grandmaster Flash attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Maikls Džeksons" hidden>
+              <img src="images/jackson_bilde.webp" alt="Maikla Džeksona attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Johans Sebastians Bahs" hidden>
+              <img src="images/johan_bilde.jpg" alt="Johanna Sebastiana Baha attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Luiss Ārmstrongs" hidden>
+              <img src="images/louis_bilde.webp" alt="Luija Ārmstronga attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Volfgangs Amadejs Mocarts" hidden>
+              <img src="images/mozart_bilde.jpg" alt="Volfganga Amadeja Mocarta attēls" data-slide>
+            </figure>
+            <figure class="gallery-frame" data-title="Pjotrs Iļičs Čaikovskis" hidden>
+              <img src="images/pyotr_bilde.jpg" alt="Pjotra Iļiča Čaikovska attēls" data-slide>
+            </figure>
+            <div class="gallery-controls">
+              <button type="button" data-prev aria-label="Iepriekšējais attēls">Iepriekšējais</button>
+              <span data-count aria-live="polite">1 / 8</span>
+              <button type="button" data-next aria-label="Nākamais attēls">Nākamais</button>
+              <button type="button" data-toggle-autoscroll aria-pressed="true">Apturēt automātisko pārslēgšanu</button>
+            </div>
+          </div>
+          <div class="h2_right">
+            <h2><i>Izstādes bildes</i></h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="par-mums">
+      <article>
+        <div class="container about-content">
+          <div>
+            <h2><i>Par virtuālo izstādi</i></h2>
+            <img src="images/bilde2.jpg" alt="Virtuālās izstādes attēls">
+          </div>
+          <p>Mūzika ir attīstījusies līdz ar cilvēci — no seniem ritmiem un tautasdziesmām līdz klasiskajām simfonijām un mūsdienu populārajai mūzikai. Dažādos laikmetos komponisti un izpildītāji ir radījuši jaunus stilus, instrumentus un skanējumu. Šajā izstādē iepazīstinām ar mūziķiem, kuru darbi ietekmējuši mūzikas vēsturi un joprojām iedvesmo klausītājus visā pasaulē.</p>
+        </div>
+      </article>
+    </section>
+
+    <section class="section image-gallery" id="attelu-galerija">
+      <div class="container">
+        <h2><i>Izmantoto fotoattēlu galerija</i></h2>
+        <div class="image-gallery-grid">
+          <figure class="image-gallery-card">
+            <img src="images/beethoven_bilde.jpg" alt="Bēthovena portrets">
+            <figcaption>Ludvigs van Bēthovens</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/bob_bilde.webp" alt="Boba Mārlija portrets">
+            <figcaption>Bobs Mārlijs</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/flash_bilde.webp" alt="Grandmaster Flash portrets">
+            <figcaption>Grandmaster Flash</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/jackson_bilde.webp" alt="Maikla Džeksona portrets">
+            <figcaption>Maikls Džeksons</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/johan_bilde.jpg" alt="Johanna Sebastiana Baha portrets">
+            <figcaption>Johans Sebastians Bahs</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/louis_bilde.webp" alt="Luija Ārmstronga portrets">
+            <figcaption>Luiss Ārmstrongs</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/mozart_bilde.jpg" alt="Volfganga Amadeja Mocarta portrets">
+            <figcaption>Volfgangs Amadejs Mocarts</figcaption>
+          </figure>
+          <figure class="image-gallery-card">
+            <img src="images/pyotr_bilde.jpg" alt="Pjotra Iļiča Čaikovska portrets">
+            <figcaption>Pjotrs Iļičs Čaikovskis</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>Jēkaba Zālītes Izstāde</p>
+      <p>Kontaktēt: zalitejekabs@gmail.com</p>
+      <p>© 2026</p>
+    </div>
+  </footer>
+</body>
+</html>
